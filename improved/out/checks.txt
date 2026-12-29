@@ -1,0 +1,10 @@
+plants in the file: 212
+Table 4 column 1: N used 133, complete rows counted 133: passed
+Table 4 column 2: N used 137, complete rows counted 137: passed
+Table 4 column 3: N used 136, complete rows counted 136: passed
+Table 5 column 1: N used 170, complete rows of column 3 170: passed
+Table 5 column 2: N used 170, complete rows of column 3 170: passed
+Table 5 column 3: N used 170, complete rows of column 3 170: passed
+Table 4 column 1: median regression solution unique: yes
+Table 4 column 2: median regression solution unique: no (another set of coefficients gives the same fit: printed digits may differ)
+No printed number is compared here: the authors' data are not published (made-up files give no number of the study).

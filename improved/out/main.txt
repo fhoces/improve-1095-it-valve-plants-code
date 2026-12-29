@@ -1,0 +1,4 @@
+MADE-UP DATA (test/fake212, test/make_fake.py with 212 plants, seed 11). These outputs test the code; no number here is a result of the study.
+Table 5 column 3 (main number of the paper), marginal effects at the mean:
+  3D-CAD 0.228251 (SE 0.077611); new CNC 0.211109 (SE 0.069606); N 170; pseudo R2 0.1252
+Printed (for real data only): 0.156 (0.069) and 0.132 (0.061), N 182. Not compared: made-up data.

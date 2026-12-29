@@ -1,0 +1,16 @@
+name	estimate	se	n	fit	lad_unique
+table4_col1_cnc_quality	-0.846756	0.111394	133	0.340692	yes
+table4_col1_new_fms	-0.277132	0.093243	133	0.340692	yes
+table4_col1_new_sensors	0.027110	0.110588	133	0.340692	yes
+table4_col1_new_techtrain	-0.502365	0.090462	133	0.340692	yes
+table4_col1_new_teams	0.119093	0.083751	133	0.340692	yes
+table4_col2_cnc_quality	-0.250141	0.090557	137	0.194165	no
+table4_col2_new_fms	-0.127167	0.085164	137	0.194165	no
+table4_col2_new_sensors	-0.052579	0.103267	137	0.194165	no
+table4_col2_new_techtrain	-0.249568	0.078025	137	0.194165	no
+table4_col2_new_teams	-0.118527	0.069173	137	0.194165	no
+table4_col3_cnc_quality	0.016415	0.079074	136	0.565299	
+table4_col3_new_fms	-0.060199	0.068470	136	0.565299	
+table4_col3_new_sensors	-0.887160	0.077218	136	0.565299	
+table4_col3_new_techtrain	0.071672	0.064217	136	0.565299	
+table4_col3_new_teams	0.010956	0.057791	136	0.565299	

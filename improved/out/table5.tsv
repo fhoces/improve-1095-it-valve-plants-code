@@ -1,0 +1,11 @@
+name	estimate	se	n	fit
+table5_col1_new_cad3d	0.225407	0.077142	170	0.077816
+table5_col1_dep_mean	0.305882		170	0.077816
+table5_col2_new_cad3d	0.224992	0.077510	170	0.109174
+table5_col2_new_cnc	0.212207	0.070686	170	0.109174
+table5_col2_dep_mean	0.305882		170	0.109174
+table5_col3_new_cad3d	0.228251	0.077611	170	0.125237
+table5_col3_new_cnc	0.211109	0.069606	170	0.125237
+table5_col3_new_fms	-0.146670	0.082334	170	0.125237
+table5_col3_new_sensors	0.093823	0.119886	170	0.125237
+table5_col3_dep_mean	0.305882		170	0.125237

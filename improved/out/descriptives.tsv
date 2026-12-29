@@ -1,0 +1,13 @@
+name	value	n
+table3_A_adopt_fms	0.176190	210
+table3_A_adopt_sensors	0.132075	212
+table3_A_adopt_cad3d	0.377358	212
+table3_A_adopt_techtrain	0.183962	212
+table3_A_adopt_teams	0.250000	212
+table3_A_new_cnc	0.810680	206
+table3_B_logchange_cnc	-0.200371	197
+table3_C_change_setup	-0.236803	148
+table3_C_change_run	-0.178889	152
+table3_C_change_insp	-0.098602	155
+table3_D_catalog_fell	0.307692	182
+table3_D_catalog_rose	0.153846	182

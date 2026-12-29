@@ -1,0 +1,36 @@
+name	printed	printed_se	printed_n	place
+table5_col3_new_cad3d	0.156	0.069	182	Table 5, column 3 (main number)
+table5_col3_new_cnc	0.132	0.061	182	Table 5, column 3 (main number)
+table5_col3_new_fms	-0.221	0.044	182	Table 5, column 3
+table5_col3_new_sensors	-0.041	0.082	182	Table 5, column 3
+table5_col1_new_cad3d	0.161	0.069	182	Table 5, column 1
+table5_col2_new_cad3d	0.151	0.069	182	Table 5, column 2
+table5_col2_new_cnc	0.134	0.065	182	Table 5, column 2
+table5_col3_dep_mean	0.24		182	Table 5, note b
+table4_col1_cnc_quality	-0.777	0.048	146	Table 4, column 1
+table4_col1_new_fms	-0.184	0.052	146	Table 4, column 1
+table4_col1_new_sensors	-0.043	0.060	146	Table 4, column 1
+table4_col1_new_techtrain	-0.549	0.050	146	Table 4, column 1
+table4_col1_new_teams	0.014	0.044	146	Table 4, column 1
+table4_col2_cnc_quality	-0.438	0.079	140	Table 4, column 2
+table4_col2_new_fms	-0.191	0.089	140	Table 4, column 2
+table4_col2_new_sensors	0.057	0.098	140	Table 4, column 2
+table4_col2_new_techtrain	-0.308	0.083	140	Table 4, column 2
+table4_col2_new_teams	0.041	0.072	140	Table 4, column 2
+table4_col3_cnc_quality	-0.139	0.265	151	Table 4, column 3
+table4_col3_new_fms	0.237	0.301	151	Table 4, column 3
+table4_col3_new_sensors	-0.884	0.341	151	Table 4, column 3
+table4_col3_new_techtrain	-0.266	0.299	151	Table 4, column 3
+table4_col3_new_teams	-0.417	0.262	151	Table 4, column 3
+table3_A_adopt_fms	0.151			Table 3, Panel A
+table3_A_adopt_sensors	0.137			Table 3, Panel A
+table3_A_adopt_cad3d	0.387			Table 3, Panel A
+table3_A_new_cnc	0.736			Table 3, Panel A
+table3_A_adopt_techtrain	0.211			Table 3, Panel A
+table3_A_adopt_teams	0.298			Table 3, Panel A
+table3_B_logchange_cnc	-0.189			Table 3, Panel B
+table3_C_change_setup	-0.681			Table 3, Panel C
+table3_C_change_run	-0.371			Table 3, Panel C
+table3_C_change_insp	-0.334			Table 3, Panel C
+table3_D_catalog_fell	0.25		184	Table 3, Panel D
+table3_D_catalog_rose	0.13		184	Table 3, Panel D

@@ -1,0 +1,14 @@
+switch	value	place_in_paper
+ADOPT_WINDOW	1998-2002	Tables 4 and 5 ('97-02'); pages 24-25 ('after 1997')
+CNC_QUALITY	ln97_minus_ln02	Table 4; pages 20-21 (a fall in machines read as a reduction in setup time)
+TIME_CHANGE	log	equation (7), pages 19-20; Table 4 heading says percentage change
+NEW_CNC_MIN	1	page 16 (machines less than 5 years old, 'newcnc'); Table 5
+CATALOG_DOWN	decreased	page 27; Table 5 note b
+AGE_CONTROLS	dummies (10, 20, 30, 40, 50)	Table 4 note a ('five age dummies', bands not given); Table 5 note a
+WORKERS	level	notes of Tables 4 and 5 ('number of shopfloor workers')
+TABLE5_SAMPLE	common	Table 5 (the same N printed in every column)
+PROBIT_ME	discrete	Table 5 note b ('probit evaluated at the mean')
+QREG_VCOV	iid hsheather	Table 4 note (median regression); kind of standard error not stated
+BLANK_OR_ZERO_TIME	dropped from that column	equation (7): log of a zero time is undefined
+ZERO_CNC_MACHINES	dropped from Table 4	pages 16 and 20: log change in machines undefined at zero; not stated
+TABLE3_LOG_CHANGE	mean of plant log changes	Table 3 panels B to D; not stated

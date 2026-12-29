@@ -1,0 +1,20 @@
+Mon Dec 28 15:55:32 PST 2026
+PASS  T1 run on 212 made-up plants, N checks  Table 4 column 1: N used 133, complete rows counted 133: passed
+PASS  T2 Table 5 col 3: own probit and discrete marginal effects agree (< 0.000005)  largest gap 4.80e-07
+PASS  T3 Table 4: median columns at the exact minimum, least squares agree  col1 SAD 35.961783 vs 35.961785, zero residuals 13 of 13 needed; col2 SAD 30.828815 vs 30.828817, zero residuals 13 of 13 needed; col3 OLS gap 4.6e-07
+PASS  T8 N from the raw file: Table 5 and Table 4 columns, plants in the file  Table 5 170 vs 170; Table 4 [133, 137, 136] vs [133, 137, 136]; file rows 212
+PASS  T4 adoption coding 1998-2002 on a hand table  got [1.0, 1.0, 0.0, 0.0, 0.0, nan, nan, 0.0]
+PASS  T5 recovery of known effects at n 5,000 (each within 3 SE)  worst 1.99 SE
+PASS  T6 stop on label 'Decreased'  STOP: pctcat_dir has labels outside ['decreased', 'increased', 'same']: ['Decreased']
+PASS  T6 stop on column teams_year missing  STOP: columns missing from the survey file: teams_year
+PASS  T6 stop on text in a number column  STOP: column setup_97: values that are not numbers, e.g. 'n/a'
+PASS  T7 stop when survey.csv is missing  STOP: no survey.csv in <temp folder>
+10 of 10 passed
+CAUGHT  a. adoption window counts 1997: failing tests ['T4', 'T5'], expected T4
+CAUGHT  b. CNC quality sign flipped: failing tests ['T5'], expected T5
+CAUGHT  d. marginal effects as derivatives: failing tests ['T2'], expected T2
+CAUGHT  e. three rows dropped in silence: failing tests ['T1', 'T3', 'T8'], expected T1
+CAUGHT  f. wrong answer coded as catalog down: failing tests ['T5'], expected T5
+CAUGHT  g. plants answering 'same' dropped at load (second check): failing tests ['T8'], expected T8
+CAUGHT  h. plants above 100 shopfloor workers dropped at load (second check): failing tests ['T8'], expected T8
+7 of 7 planted errors caught

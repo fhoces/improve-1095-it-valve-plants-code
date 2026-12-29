@@ -1,0 +1,80 @@
+FROZEN NOTE, study 1095 (Bartel, Ichniowski and Shaw, NBER Working Paper 11773, November 2005). Clock (date, before any code was written or run):
+Mon Dec 28 15:43:54 PST 2026
+
+WHAT THIS BUILD IS
+Code alone, for the published level 3 (method in detail; no code or data published). The data are the authors' own telephone survey of
+212 US valve-making plants (2002 to 2003, recall answers for 1997), never published. There are no data to run. The code is tested only on
+made-up files. Made-up data never give a number of the study, and no number below is computed by us.
+Target level: 4, mark "our code, never run on the authors' data" (round note of 28 December, route 3).
+The search for materials (2026-12-28, 8 requests) found nothing: DataCite (3 queries) 0 candidates; GitHub repository search (2) 0;
+Harvard Dataverse API 403; openICPSR search 500; two web searches, bibliographic records only; the second author's... the Stanford GSB page
+of the article links only the journal (academic.oup.com, refused with 403 on 2026-12-01: for the browser).
+
+MAIN NUMBER (target, for whoever later has the data)
+Table 5, column 3 (PDF page 49, printed page 47): probit of "percent catalog down, 1997-2002", marginal effects at the mean.
+Introduced 3D-CAD 97-02: 0.156 (SE 0.069); Bought New CNC Machine 97-02: 0.132 (SE 0.061); N 182; pseudo R2 0.18.
+Same column: FMS -0.221 (0.044); automated sensors -0.041 (0.082). Columns 1 and 2: 3D-CAD 0.161 (0.069); 3D-CAD 0.151 (0.069) and
+new CNC 0.134 (0.065); N 182 each; pseudo R2 0.11, 0.12. Dependent mean 0.24 (note b).
+Runner-up, also built: Table 4 (PDF page 48, printed page 46). Median regressions (columns 1, 2) and least squares (column 3) of the
+1997-2002 log change in setup, run and inspection time of the main product. CNC quality -0.777 (0.048), -0.438 (0.079), -0.139 (0.265);
+FMS -0.184 (0.052), -0.191 (0.089), 0.237 (0.301); sensors -0.043 (0.060), 0.057 (0.098), -0.884 (0.341); technical training
+-0.549 (0.050), -0.308 (0.083), -0.266 (0.299); teams 0.014 (0.044), 0.041 (0.072), -0.417 (0.262); N 146, 140, 151; pseudo R2 0.12,
+0.15, 0.10.
+Intermediate targets (Table 3, PDF page 47): Panel A, share adopting 1997-2002: FMS 0.151, sensors 0.137, 3D-CAD 0.387, new CNC 0.736,
+technical training 0.211, teams 0.298. Panel B: mean log change in CNC machines on the main product -0.189. Panel C: mean log change
+setup -0.681, run -0.371, inspection -0.334. Panel D: share "percent catalog fell" 0.25 (N 184), "rose" 0.13.
+All printed numbers go in test/targets.tsv with their table; the code never holds them. They are compared only with --targets.
+
+MATCH RULE (for real data only; made-up data are never compared with them): N is the first gate (182; 146, 140, 151). Then each marginal
+effect and coefficient within 4 percent, same sign, and rounding to the printed three decimals (the 4 percent band around 0.156 also passes
+0.150 to 0.162, so the printed digits decide); its standard error beside it, rounding to the printed digits.
+Agreement between two of our own computations: less than 0.000005 apart.
+
+INPUTS EXPECTED (not available): one file, one row per responding plant (212 rows), with the answers named on pages 15 and 16 and in the
+Table notes. The authors' column names are unknown: code/columns-template.tsv maps our names to theirs. Our names:
+plant_id; setup_97, setup_02, run_97, run_02, insp_97, insp_02 (hours per unit of the main product); ncnc_97, ncnc_02 (CNC machines used
+to produce one unit of the main product); cnc_lt5, cnc_5to10, cnc_gt10 (CNC machines of the plant by age); fms, fms_year; sensors,
+sensors_year; cad3d, cad3d_year; techtrain, techtrain_year; teams, teams_year (1 = has it, year of adoption); pctcat_97, pctcat_02;
+pctcat_dir (increased / decreased / same); plant_age (years); shopfloor_workers; union (1/0). Blank = not answered.
+
+CHOICES THE PAPER LEAVES OPEN (switch name = default; place in the paper; reason)
+1. adopt_window = 1998 to 2002 inclusive. "Introduced ... 97-02" (Tables 4, 5); pages 24 and 25 speak of adoption "after 1997". A plant
+   that has the item and gives a year outside the window, or no year, is 0 when the year is outside, missing when the year is blank.
+   Alternative: 1997 to 2002.
+2. cnc_quality = ln(ncnc_97) - ln(ncnc_02), a fall in machines is a rise in quality. Page 20 to 21: a median change in ln(machine) of
+   -0.54 with coefficient -0.777 "implies a reduction in setup time of .42 ln-units", which fixes the sign. Alternative: ln(02) - ln(97).
+3. time_change = ln(t_02) - ln(t_97). Equation (7), page 19, and page 20 ("log change"), though the Table 4 heading says "percentage
+   change". A zero or blank time drops the plant from that column (log undefined). Alternative: (t_02 - t_97) / t_97.
+4. new_cnc = 1 when cnc_lt5 > 0 (page 16: "how many are less than 5 years old (newcnc)"); 0 when cnc_lt5 = 0; missing when blank.
+   The survey ran July 2002 to March 2003, so "less than 5 years old" stands for 1997-2002.
+5. catalog_down = 1 when pctcat_dir is "decreased", 0 when "increased" or "same", missing when blank (page 27, Table 5 note b).
+   Any other label stops the run.
+6. age_controls = five dummies from six bands of plant age in years: under 10 (omitted), 10-19, 20-29, 30-39, 40-49, 50 and over.
+   Table 4 note a says "five age dummies" and gives no bands. Same dummies in Table 5 (its note says "age of plants").
+   Alternative: plant age in years, linear.
+7. workers_control = number of shopfloor workers in levels (notes of Tables 4 and 5: "number of shopfloor workers"). Alternative: log.
+8. sample = listwise per column for Table 4. For Table 5 one common sample, the rows complete for column 3 (N is 182 in all three
+   columns). Alternative: listwise per column.
+9. probit_me = marginal effect at the mean of every regressor; for a 0/1 regressor the discrete change from 0 to 1 at the means of the
+   others, delta-method standard errors (note b: "probit evaluated at the mean"; this is the rule of Stata's dprobit, the common tool of
+   2005). Alternative: derivative for all.
+10. qreg_se = standard errors of the median regression from the residual density with the Hall-Sheather bandwidth, under iid errors
+   (the default kind of Stata's qreg). Our tool (statsmodels) estimates the density by a kernel, not by Stata's "fitted" method:
+   standard errors may differ in the second digit. Coefficients are not affected.
+11. Table 3 log changes = mean over plants of each plant's log change (ln of the ratio of printed means gives -0.602 for setup, far from
+   the printed -0.681; the mean of plant log changes is the reading that can give it). Only an intermediate check.
+
+TESTS THAT MUST FAIL (planted errors, on made-up files)
+a. adopt_window that counts adoption before 1998 (planted in a copy of the code): the recovery of known effects must fail.
+b. cnc_quality with the sign flipped: the recovery of the CNC effect must fail (wrong sign).
+c. A file with "Decreased" spelled differently, or a missing column: the run must stop with a clear message, not code 0.
+d. Marginal effects as derivatives instead of discrete changes: the independent hand computation must disagree.
+e. A silent drop of rows (planted): the N check against the count of complete rows must fail.
+Passing tests: an independent probit (scipy, own likelihood) and an independent median regression (linear program) agree with the main
+code within 0.000005; recovery of known effects on a large made-up sample (n about 5,000) within 3 standard errors.
+
+WHAT I HAD SEEN OF THE RESULT: the printed tables only (above). No data exist to see.
+
+ADDED Mon Dec 28 15:44:24 PST 2026: a slip in the search paragraph above, "the second author's... the Stanford GSB page", should read "the Stanford GSB page of the article (Kathryn Shaw's school)". Nothing else changed.
+
+ADDED Mon Dec 28 15:47:50 PST 2026 (after the first test run on made-up files, before any real data, which do not exist): the coefficients of the median columns of Table 4 are the exact minimum of the sum of absolute deviations found by a linear program (a vertex, as Stata's qreg gives), not statsmodels' iterative reweighting, which stopped near but not at the minimum on a made-up file whose minimum is not unique. Standard errors stay as in choice 10. Test T3 now checks the minimum and the vertex property instead of equality with a second solver. A non-unique minimum is reported in out/checks.txt.
