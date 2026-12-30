@@ -5,8 +5,8 @@
 | Study | How Does Information Technology Affect Productivity? Plant-Level Comparisons of Product Innovation, Process Improvement, and Worker Skills |
 | Authors | Ann Bartel, Casey Ichniowski and Kathryn Shaw, 2005 (journal version 2007) |
 | Version used | NBER Working Paper 11773, November 2005, https://www.nber.org/papers/w11773 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code of the census project written from the paper, from the survey file the paper describes to Tables 4 and 5; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code of the census project written from the paper, from the survey file the paper describes to Tables 4 and 5; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.36 dollars at API list prices: 2.47 for the searches, the code and its checks and 1.89 for the second check and this repository |
